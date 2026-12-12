@@ -10,7 +10,7 @@
 <a href="https://vectorizer.dev"><img src="assets/06-vectorizer.svg" width="100%" alt="06 Vectorizer: JPG and PNG into editable SVG, on your device."></a>
 <a href="https://cyberlinksec.com"><img src="assets/07-cyberlink-security.svg" width="100%" alt="07 CyberLink Security: Incident response, penetration testing, security engineering."></a>
 
-<br><br>
+<br>
 
 <a href="https://cal.com/jelena-stricak"><img src="assets/link-book-a-call.svg" height="42" alt="Book a call"></a>
 <a href="https://yels.dev"><img src="assets/link-yels-dev.svg" height="42" alt="yels.dev"></a>
